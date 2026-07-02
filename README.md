@@ -3,6 +3,7 @@
 # autocrystal Shiny Hunting Bot
  
  API Project: https://github.com/w0pgsc/autocrystal-API-Frontend
+ Discord: w0p
 
 ## Functions
 

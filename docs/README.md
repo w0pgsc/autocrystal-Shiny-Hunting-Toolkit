@@ -12,7 +12,8 @@
 <p align="center">
   <b>Pokémon G/S/C Automated Shiny & Perfect DV Hunting, Fishing, Headbutt, Egg, Static, Item & Level Grinding Toolkit</b><br>
   <b>API Project:</b> <a href="https://github.com/w0pgsc/autocrystal-API-Frontend">w0p-autocrystal</a><br>
-  <b>Discord:</b> w0p
+  <b>Discord:</b> w0p<br>
+  <b>Discord server:</b> <a href="https://discord.gg/xmR8YGtyCh">discord.gg/xmR8YGtyCh</a>
 </p>
 <p align="center">
 <img width="115" height="100" alt="launcher_art" src="https://github.com/user-attachments/assets/f71e211e-3df6-4fa6-ae47-b6b8dcb60f87" />
